@@ -1,0 +1,14 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: demo
+  profiles:
+    default: dev
+  jpa:
+    open-in-view: false
+
+app:
+  greeting:
+    prefix: Hello

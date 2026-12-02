@@ -1,0 +1,3 @@
+app:
+  greeting:
+    prefix: Good day (prod)
