@@ -1,4 +1,4 @@
-package com.example.demo;
+package learn;
 
 import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.web.bind.annotation.GetMapping;

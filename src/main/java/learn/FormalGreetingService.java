@@ -1,6 +1,5 @@
-package com.example.demo;
+package learn;
 
-import org.springframework.context.annotation.Primary;
 import org.springframework.stereotype.Service;
 
 @Service
